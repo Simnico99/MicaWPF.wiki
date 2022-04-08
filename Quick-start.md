@@ -42,3 +42,10 @@ public partial class MainWindow : MicaWindow
 }
 
 ```
+
+The result on Windows 11:<br/>
+![image](https://user-images.githubusercontent.com/80013536/162547677-04d5649b-adc7-4185-b25a-e94b3f140500.png)
+
+The result on Windows 10:<br/>
+![image](https://user-images.githubusercontent.com/80013536/162547785-fadb30c1-da1c-477d-805e-78cf7a2f0129.png)
+
