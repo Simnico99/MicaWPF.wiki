@@ -1,5 +1,6 @@
 ## Basic Explanation
-This way should only be used when using a 3rd party window or for compatibility reasons with your custom window style etc...
+This way should only be used when using a 3rd party window or for compatibility reasons with your custom window style etc.
+The recommanded way is explained here: [Quick Start](https://github.com/Simnico99/MicaWPF/wiki/Quick-start).
 
 ## Usage
 MainWindow.xaml.cs
