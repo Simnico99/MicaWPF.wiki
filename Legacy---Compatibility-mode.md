@@ -1,14 +1,21 @@
 ## Contents
-<li>
-[Basic Explanation](#basic-explanation)
-[Usage](#usage)
-[Result](#result)
+  <ol>
+    <li>
+      <a href="#basic-explanation">Basic Explanation</a>
+    </li>
+    <li>
+      <a href="#usage">Usage</a>
+    </li>
+    <li>
+      <a href="#results">Results</a>
+    </li>
+  </ol>
 
-### Basic Explanation
+## Basic Explanation
 This way should only be used when using a 3rd party window or for compatibility reasons with your custom window style etc.
 The recommanded way is explained here: [Quick Start](https://github.com/Simnico99/MicaWPF/wiki/Quick-start).
 
-### Usage
+## Usage
 MainWindow.xaml.cs
 ```CSharp
 using System.Windows;
@@ -31,7 +38,7 @@ public partial class MainWindow : Window
 }
 ```
 
-### Result
+## Results
 Windows 11:<br/>
 ![image](https://user-images.githubusercontent.com/80013536/162547677-04d5649b-adc7-4185-b25a-e94b3f140500.png)
 
