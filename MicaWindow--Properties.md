@@ -57,9 +57,8 @@
     </li>
   </ol>
 </details>
-<hr/>
 
-### IsThemeAware
+## IsThemeAware
 
 #### Explanation
 The `IsThemeAware` Property allow you to specify if you want the application to listen for Windows 10/11 theme changes and change theme accordingly it will is supposed to be used with the Theme property. (It is Enabled by default.)
@@ -95,11 +94,8 @@ If this settings is changed while the app is running it will Hook or Unhook itse
 
 Results (Note I am using Dark Theme in Windows Settings):
 ![image](https://user-images.githubusercontent.com/80013536/162548548-185b09fa-8422-44a6-b884-f99920c3886f.png)
-<br/>
-<br/>
-<br/>
 
-### IsWaitingForManualThemeChange
+## IsWaitingForManualThemeChange
 
 #### Explanation
 The `IsWaitingForManualThemeChange` Property is a property you use when you want the app to listen for change of the `Theme` Property so when you change it via your code it updates the UI. (Disabled by default)
@@ -128,10 +124,8 @@ Just add the property to your MicaWindow `IsWaitingForManualThemeChange="True"`.
 </mica:MicaWindow>
 
 ```
-<br/>
-<br/>
 
-### UseWindowsAccentColor
+## UseWindowsAccentColor
 
 #### Important Note
 If the accent color, background color or foreground color is changed while the application is running you must use the `RefreshTheme()` methods on the current window.
@@ -178,16 +172,13 @@ Windows 10 (Note that the border follow the accent color):
 <br/>
 <br/>
 
-### Theme
+## Theme
 
 #### Explanation
 The `Theme` property should be used with the `IsThemeAware` property.
 
 #### Usage
 For usage see [IsThemeAware](#isthemeaware) for examples and usages.
-<br/>
-<br/>
-<br/>
 
 ### SystemBackdropType
 
@@ -236,11 +227,8 @@ SystemBackdropType="Acrylic"
 SystemBackdropType="None"
 ```
 ![None_Exemple](https://user-images.githubusercontent.com/80013536/146576608-f4300db9-7a45-4bcd-ba13-c79160e2bca8.png)
-<br/>
-<br/>
-<br/>
 
-### CaptionHeight
+## CaptionHeight
 
 #### Explanation
 The `CaptionHeight` property will change the size of the grabbable area in the title bar, this means when grabbing the window the area will be this size in pixel.
@@ -268,10 +256,8 @@ It's easy to use just add the `CaptionHeight` property to your MicaWindow to cha
     </Grid>
 </mica:MicaWindow>
 ```
-<br/>
-<br/>
 
-### Accent,Foreground,Background
+## Accent,Foreground,Background
 
 #### Important Note
 If the accent color, background color or foreground color is changed while the application is running you must use the `RefreshTheme()` methods on the current window.
