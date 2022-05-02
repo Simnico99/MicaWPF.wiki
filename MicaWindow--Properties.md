@@ -11,7 +11,7 @@
       </ul>
     </li>
     <li>
-      <a href="#UseWindowsAccentColor">UseWindowsAccentColor</a>
+      <a href="#UseSystemAccent">UseSystemAccent</a>
       <ul>
         <li><a href="#important-note">Important Note</a></li>
         <li><a href="#Explanation-1">Explanation</a></li>
@@ -126,13 +126,13 @@ Just add the property to your MicaWindow `IsWaitingForManualThemeChange="True"`.
 
 ```
 
-## UseWindowsAccentColor
+## UseSystemAccent
 
 #### Important Note
 If the accent color, background color or foreground color is changed while the application is running you must use the `RefreshTheme()` methods on the current window.
 
 #### Explanation
-The `UseWindowsAccentColor` property dictates if the window will use the accent color the user has configured in their theme settings in Windows or not.
+The `UseSystemAccent` property dictates if the window will use the accent color the user has configured in their theme settings in Windows or not.
 
 When Enabled it will use the Configured color in the theme settings on windows. (Enabled By default)
 
