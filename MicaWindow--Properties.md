@@ -1,18 +1,77 @@
-# MicaWindow Properties
+<details open="open">
+  <summary><h2 style="display: inline-block">Table of Contents</h2></summary>
+  <ol>
+    <li>
+      <a href="#IsThemeAware">IsThemeAware</a>
+      <ul>
+        <li><a href="#Explanation">Explanation</a></li>
+        <li><a href="#Usage">Usage</a></li>
+        <li><a href="#Exemples">Exemples</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#UseWindowsAccentColor">UseWindowsAccentColor</a>
+      <ul>
+        <li><a href="#important-note">Important Note</a></li>
+        <li><a href="#Explanation-1">Explanation</a></li>
+        <li><a href="#Usage-1">Usage</a></li>
+        <li><a href="#Exemples-1">Exemples</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#IsWaitingForManualThemeChange">IsWaitingForManualThemeChange</a>
+      <ul>
+        <li><a href="#Explanation-2">Explanation</a></li>
+        <li><a href="#Usage-2">Usage</a></li>
+        <li><a href="#Exemples-2">Exemples</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#Theme">Theme</a>
+      <ul>
+        <li><a href="#Explanation-3">Explanation</a></li>
+        <li><a href="#Usage-3">Usage</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#SystemBackdropType">SystemBackdropType</a>
+      <ul>
+        <li><a href="#Explanation-4">Explanation</a></li>
+        <li><a href="#Usage-4">Usage</a></li>
+        <li><a href="#Exemples-3">Exemples</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#CaptionHeight">CaptionHeight</a>
+      <ul>
+        <li><a href="#Explanation-5">Explanation</a></li>
+        <li><a href="#Usage-5">Usage</a></li>
+        <li><a href="#Exemples-4">Exemples</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#AccentForegroundBackground">Accent,Foreground,Background</a>
+      <ul>
+        <li><a href="#important-note-1">Important Note</a></li>
+      </ul>
+    </li>
+  </ol>
+</details>
+<hr/>
 
-## IsThemeAware
+### IsThemeAware
 
-### Explanation
+#### Explanation
 The `IsThemeAware` Property allow you to specify if you want the application to listen for Windows 10/11 theme changes and change theme accordingly it will is supposed to be used with the Theme property. (It is Enabled by default.)
 
-### Usage
+#### Usage
 When using `IsThemeAware = true` your should keep `Theme = WindowsTheme.Auto` as it is listenting for theme changes and will set the theme itself. 
 
 If using `IsThemeAware = false` then you should precise the Theme using `Theme = WindowsTheme.Dark` or `WindowsTheme.Light` if kept to auto it will check for the theme at start and stay like that if the user change his windows theme while using your app.
 
 If this settings is changed while the app is running it will Hook or Unhook itself automatically to the event so no need to refresh the window.
 
-###Exemples:
+#### Exemples:
 ```Xaml
 <mica:MicaWindow  
         x:Class="MicaWPF.DesktopApp.MainWindow"
@@ -40,15 +99,15 @@ Results (Note I am using Dark Theme in Windows Settings):
 <br/>
 <br/>
 
-## IsWaitingForManualThemeChange
+### IsWaitingForManualThemeChange
 
-### Explanation
+#### Explanation
 The `IsWaitingForManualThemeChange` Property is a property you use when you want the app to listen for change of the `Theme` Property so when you change it via your code it updates the UI. (Disabled by default)
 
-### Usage
+#### Usage
 Just add the property to your MicaWindow `IsWaitingForManualThemeChange="True"`.
 
-### Exemples:
+#### Exemples:
 ```Xaml
 <mica:MicaWindow  
         x:Class="MicaWPF.DesktopApp.MainWindow"
@@ -72,20 +131,20 @@ Just add the property to your MicaWindow `IsWaitingForManualThemeChange="True"`.
 <br/>
 <br/>
 
-## UseWindowsAccentColor
+### UseWindowsAccentColor
 
-### Important Note
+#### Important Note
 If the accent color, background color or foreground color is changed while the application is running you must use the `RefreshTheme()` methods on the current window.
 
-### Explanation
+#### Explanation
 The `UseWindowsAccentColor` property dictates if the window will use the accent color the user has configured in their theme settings in Windows or not.
 
 When Enabled it will use the Configured color in the theme settings on windows. (Enabled By default)
 
-### Usage
+#### Usage
 It will override `Accent` property so when enabled you shouldn't set the `Accent` property. If it is disabled it will not sync with the Windows settings and will use the Default accent color according to the light or dark theme also you can override this behavior by setting the `Accent` property yourself.
 
-### Exemples:
+#### Exemples:
 ```Xaml
 <mica:MicaWindow  
         x:Class="MicaWPF.DesktopApp.MainWindow"
@@ -119,26 +178,26 @@ Windows 10 (Note that the border follow the accent color):
 <br/>
 <br/>
 
-## Theme
+### Theme
 
-### Explanation
+#### Explanation
 The `Theme` property should be used with the `IsThemeAware` property.
 
-### Usage
+#### Usage
 For usage see [IsThemeAware](#isthemeaware) for examples and usages.
 <br/>
 <br/>
 <br/>
 
-## SystemBackdropType
+### SystemBackdropType
 
-### Explanation
+#### Explanation
 The `SystemBackdropType` property will dictate how the background of the window will behave see results to see the type available.
 
-### Usage
+#### Usage
 It is simple to use just add it to to the MicaWindow and chose your type.
 
-### Exemples:
+#### Exemples:
 ```Xaml
 <mica:MicaWindow  
         x:Class="MicaWPF.DesktopApp.MainWindow"
@@ -181,15 +240,15 @@ SystemBackdropType="None"
 <br/>
 <br/>
 
-## CaptionHeight
+### CaptionHeight
 
-### Explanation
+#### Explanation
 The `CaptionHeight` property will change the size of the grabbable area in the title bar, this means when grabbing the window the area will be this size in pixel.
 
-### Usage
+#### Usage
 It's easy to use just add the `CaptionHeight` property to your MicaWindow to change it. (20px by default)
 
-### Exemples:
+#### Exemples:
 ```Xaml
 <mica:MicaWindow  
         x:Class="MicaWPF.DesktopApp.MainWindow"
@@ -212,7 +271,7 @@ It's easy to use just add the `CaptionHeight` property to your MicaWindow to cha
 <br/>
 <br/>
 
-## Accent,Foreground,Background
+### Accent,Foreground,Background
 
-### Important Note
+#### Important Note
 If the accent color, background color or foreground color is changed while the application is running you must use the `RefreshTheme()` methods on the current window.
