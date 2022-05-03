@@ -3,6 +3,9 @@
     <a href="https://github.com/Simnico99/MicaWPF/wiki/Quick-start">Quick start</a>
   </li>
   <li>
+    <a href="https://github.com/Simnico99/MicaWPF/wiki/Getting-started-with-controls">Gettings started with controls</a>
+  </li>
+  <li>
     <a href="https://github.com/Simnico99/MicaWPF/wiki#controls-properties">Controls Properties</a>
     <ul>
       <li>
