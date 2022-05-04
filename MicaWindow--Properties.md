@@ -98,7 +98,7 @@ It's easy to use just add the `CaptionHeight` property to your MicaWindow to cha
 </mica:MicaWindow>
 ```
 
-## CaptionHeight
+## ChangeTitleColorWhenInactive
 
 #### Explanation
 The `ChangeTitleColorWhenInactive` property changes if the text Titlebar text will change color when the Window is inactive.
