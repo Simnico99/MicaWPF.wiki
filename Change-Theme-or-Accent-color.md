@@ -11,21 +11,22 @@
           <li><a href="#UpdateAccentsFromWindows">UpdateAccentsFromWindows</a></li>
           <li><a href="#updateaccentscolor">UpdateAccents(Color)</a></li>
         </ul>
-        <li><a href="#Properties">Properties</a></li>
-        <ul>
-          <li><a href="#UpdateAccentsFromWindows">UpdateAccentsFromWindows</a></li>
-          <li><a href="#updateaccentscolor">UpdateAccents(Color)</a></li>
-        </ul>
       </ul>
     </li>
     <li>
       <a href="#ThemeService">ThemeService</a>
       <ul>
-        <li><a href="#Usage">Usage</a></li>
-        <li><a href="#Methods">Methods</a></li>
+        <li><a href="#usage-1">Usage</a></li>
+        <li><a href="#methods-1">Methods</a></li>
         <ul>
-          <li><a href="#UpdateAccentsFromWindows">UpdateAccentsFromWindows</a></li>
-          <li><a href="#updateaccentscolor">UpdateAccents(Color)</a></li>
+          <li><a href="#changethemewindowstheme">ChangeTheme(WindowsTheme)</a></li>
+          <li><a href="#enablemicawindow-backdroptype-intcaptionheight">EnableMica(Window, BackdropType, int(CaptionHeight))</a></li>
+          <li><a href="#windowsthemetoresourcethemewindowstheme">GetWindowsTheme()</a></li>
+          <li><a href="#enablemicawindow-backdroptype-intcaptionheight">WindowsThemeToResourceTheme(WindowsTheme)</a></li>
+        </ul>
+        <li><a href="#Properties">Properties</a></li>
+        <ul>
+          <li><a href="#isthemeaware--get-set-">IsThemeAware { get; set; }</a></li>
         </ul>
       </ul>
     </li>
