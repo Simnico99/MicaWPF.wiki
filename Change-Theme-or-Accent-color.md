@@ -110,7 +110,7 @@ themeService.EnableMica(this, BackdropType.Mica, 20);
 This method allows you to get the current Windows theme.
 ##### Usage Exemple:
 ```CSharp
-var currentTheme = ThemeService.GetCurrent();
+var currentTheme = ThemeService.GetWindowsTheme();
 Console.WriteLine(currentTheme.ToString());
 ```
 ##### Results:
@@ -120,10 +120,18 @@ Console output: Dark (As I am using Dark Theme on Windows)
 This method allows you to get the Ressource Uri for the specified theme.
 ##### Usage Exemple:
 ```CSharp
-var themeRessource= ThemeService.WindowsThemeToResourceTheme(WindowsTheme.Dark);
+var themeRessource = ThemeService.WindowsThemeToResourceTheme(WindowsTheme.Dark);
 Console.WriteLine(themeRessource.ToString());
 ```
 ##### Results:
 Console output: pack://application:,,,/MicaWPF;component/Styles/Themes/MicaDark.xaml
 
 ### Properties
+
+#### IsThemeAware { get; set; }
+Changing IsThemeAware will change if the Software is going to change theme if the user change it in the Windows settings (Enabled by default)
+##### Usage Exemple:
+```CSharp
+var themeService = ThemeService.GetCurrent();
+themeService.IsThemeAware = false;
+```
