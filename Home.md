@@ -14,12 +14,24 @@
 ##### List of controls
 <ul>
   <li>
-    <a href="https://github.com/Simnico99/MicaWPF/wiki/Quick-start">Quick start</a>
+    MicaButton
   </li>
-MicaButton
-MicaFrame
-MicaListViewItem
-MicaPasswordBox
-MicaProgressBar
-MicaSymbolIcon
-MicaTextBox
+  <li>
+    MicaFrame
+  </li>
+  <li>
+    MicaListViewItem
+  </li>
+  <li>
+    MicaPasswordBox
+  </li>
+  <li>
+    MicaProgressBar
+  </li>
+  <li>
+    MicaSymbolIcon
+  </li>
+  <li>
+    MicaTextBox
+  </li>
+</ul>
