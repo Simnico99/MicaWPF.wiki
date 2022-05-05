@@ -43,7 +43,9 @@ You will need to install the MicaWPF.Extension NuGet Package.
 </Application>
 ```
 2. To use the controls just add the following namespace to your Control (Window, Page, Etc)<br/>
-```Xaml xmlns:controls="clr-namespace:MicaWPF.Extension.Controls;assembly=MicaWPF.Extension"```
+```Xaml 
+xmlns:controls="clr-namespace:MicaWPF.Extension.Controls;assembly=MicaWPF.Extension"
+```
 3. Here is an exemple of a Control (MicaTextBox)
 ```Xaml
 <controls:MicaTextBox Height="34" Watermark="Test01" />
