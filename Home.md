@@ -10,7 +10,7 @@
 [MicaWindow](https://github.com/Simnico99/MicaWPF/wiki/MicaWindow--Properties)
 
 #### MicaWPF.Extension
-[Gettings started with controls](https://github.com/Simnico99/MicaWPF/wiki/Getting-started-with-controls)
+[Getting started with controls](https://github.com/Simnico99/MicaWPF/wiki/Getting-started-with-controls)
 ##### List of controls
 <ul>
   <li>
