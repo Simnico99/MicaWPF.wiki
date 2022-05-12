@@ -3,19 +3,29 @@
   <summary>Table of Contents</summary>
   <ol>
     <li>
-      <a href="#SystemBackdropType">SystemBackdropType</a>
+      <a href="#systembackdroptype">SystemBackdropType</a>
       <ul>
-        <li><a href="#Explanation-4">Explanation</a></li>
-        <li><a href="#Usage-4">Usage</a></li>
-        <li><a href="#Exemples-3">Exemples</a></li>
+        <li><a href="#usage-exemple">Usage Exemple</a></li>
+        <li><a href="#results">Results</a></li>
       </ul>
     </li>
     <li>
-      <a href="#CaptionHeight">CaptionHeight</a>
+      <a href="#captionheight">CaptionHeight</a>
       <ul>
-        <li><a href="#Explanation-5">Explanation</a></li>
-        <li><a href="#Usage-5">Usage</a></li>
-        <li><a href="#Exemples-4">Exemples</a></li>
+        <li><a href="#usage-exemple-1">Usage Exemple</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#changetitlecolorwheninactive">ChangeTitleColorWhenInactive</a>
+      <ul>
+        <li><a href="#usage-exemple-2">Usage Exemple</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#titlebarcontent">TitleBarContent</a>
+      <ul>
+        <li><a href="#usage-exemple-3">Usage Exemple</a></li>
+        <li><a href="#results-1">Results</a></li>
       </ul>
     </li>
   </ol>
@@ -110,7 +120,7 @@ The `ChangeTitleColorWhenInactive` property changes if the text Titlebar text wi
 ```
 
 #### TitleBarContent
-The `ChangeTitleColorWhenInactive` property changes if the text Titlebar text will change color when the Window is inactive.
+The `TitleBarContent` property let you add controls in the titlebar
 ##### Usage Exemple:
 ```Xaml
 <mica:MicaWindow.TitleBarContent>
