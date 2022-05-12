@@ -21,15 +21,9 @@
   </ol>
 </details>
 
-### SystemBackdropType
-
-#### Explanation
+#### SystemBackdropType
 The `SystemBackdropType` property will dictate how the background of the window will behave see results to see the type available.
-
-#### Usage
-It is simple to use just add it to to the MicaWindow and chose your type.
-
-#### Exemples:
+##### Usage Exemple:
 ```Xaml
 <mica:MicaWindow  
         x:Class="MicaWPF.DesktopApp.MainWindow"
@@ -51,7 +45,7 @@ It is simple to use just add it to to the MicaWindow and chose your type.
 
 ```
 
-Results:
+##### Results:
 ```xaml
 SystemBackdropType="Mica" <!-- This is the default one --> 
 ```
@@ -69,15 +63,9 @@ SystemBackdropType="None"
 ```
 ![None_Exemple](https://user-images.githubusercontent.com/80013536/146576608-f4300db9-7a45-4bcd-ba13-c79160e2bca8.png)
 
-## CaptionHeight
-
-#### Explanation
+#### CaptionHeight
 The `CaptionHeight` property will change the size of the grabbable area in the title bar, this means when grabbing the window the area will be this size in pixel.
-
-#### Usage
-It's easy to use just add the `CaptionHeight` property to your MicaWindow to change it. (20px by default)
-
-#### Exemples:
+##### Usage Exemple:
 ```Xaml
 <mica:MicaWindow  
         x:Class="MicaWPF.DesktopApp.MainWindow"
@@ -98,15 +86,9 @@ It's easy to use just add the `CaptionHeight` property to your MicaWindow to cha
 </mica:MicaWindow>
 ```
 
-## ChangeTitleColorWhenInactive
-
-#### Explanation
+#### ChangeTitleColorWhenInactive
 The `ChangeTitleColorWhenInactive` property changes if the text Titlebar text will change color when the Window is inactive.
-
-#### Usage
-It's easy to use just add the `CaptionHeight` property to your MicaWindow to change it. (True by default)
-
-#### Exemples:
+##### Usage Exemple:
 ```Xaml
 <mica:MicaWindow  
         x:Class="MicaWPF.DesktopApp.MainWindow"
@@ -126,3 +108,17 @@ It's easy to use just add the `CaptionHeight` property to your MicaWindow to cha
     </Grid>
 </mica:MicaWindow>
 ```
+
+#### TitleBarContent
+The `ChangeTitleColorWhenInactive` property changes if the text Titlebar text will change color when the Window is inactive.
+##### Usage Exemple:
+```Xaml
+<mica:MicaWindow.TitleBarContent>
+    <StackPanel Orientation="Horizontal">
+        <TextBlock VerticalAlignment="Center">Hello From the TitleBar!</TextBlock>
+        <controls:MicaButton Margin="5,0,0,0" Content="TitleBar Button!" />
+    </StackPanel>
+</mica:MicaWindow.TitleBarContent>
+```
+##### Results:
+![image](https://user-images.githubusercontent.com/80013536/168130242-5dfe6cf8-a28c-4e17-8b57-9857a7c705b3.png)
