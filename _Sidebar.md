@@ -9,6 +9,9 @@
     <a href="https://github.com/Simnico99/MicaWPF/wiki/Change-Theme-or-Accent-color">Change Theme or Accent color</a>
   </li>
   <li>
+    <a href="https://github.com/Simnico99/MicaWPF/wiki/Dependency-Injection">Dependency Injection</a>
+  </li>
+  <li>
     <a href="https://github.com/Simnico99/MicaWPF/wiki#controls-properties">Controls Properties</a>
     <ul>
       <li>
