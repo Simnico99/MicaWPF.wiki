@@ -2,9 +2,12 @@
 1. [Guides](#Guides)
 2. [Controls Properties](#controls-properties)
 ## Guides:<br/>
+#### MicaWPF
 [Quick Start](https://github.com/Simnico99/MicaWPF/wiki/Quick-start)<br/>
 [Change Theme or Accent color](https://github.com/Simnico99/MicaWPF/wiki/Change-Theme-or-Accent-color)<br/>
 [Legacy / Compatibility Mode](https://github.com/Simnico99/MicaWPF/wiki/Legacy---Compatibility-mode)
+#### MicaWPF.DependencyInjection
+[How to use Dependency Injection](https://github.com/Simnico99/MicaWPF/wiki/Dependency-Injection)
 ## Controls Properties:
 #### MicaWPF
 [MicaWindow](https://github.com/Simnico99/MicaWPF/wiki/MicaWindow--Properties)
