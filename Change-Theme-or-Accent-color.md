@@ -30,6 +30,9 @@
         </ul>
       </ul>
     </li>
+    <li>
+      <a href="#dependency-injection">Depedency Injection</a>
+    </li>
   </ol>
 </details>
 
@@ -136,3 +139,6 @@ Changing IsThemeAware will change if the Software is going to change theme if th
 var themeService = ThemeService.GetCurrent();
 themeService.IsThemeAware = false;
 ```
+
+## Dependency Injection
+Both services are accessible via DependencyInjection see [dependency injection implementation.](https://github.com/Simnico99/MicaWPF/wiki/Dependency-Injection)
