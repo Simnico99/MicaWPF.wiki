@@ -12,29 +12,46 @@
 #### MicaWPF
 [MicaWindow](https://github.com/Simnico99/MicaWPF/wiki/MicaWindow--Properties)
 
-#### MicaWPF.Extension
 [Getting started with controls](https://github.com/Simnico99/MicaWPF/wiki/Getting-started-with-controls)
 ##### List of controls
 <ul>
   <li>
-    MicaButton
+    AnimatedScrollBar
   </li>
   <li>
-    MicaFrame
+    AnimatedScrollViewer
   </li>
   <li>
-    MicaListViewItem
+    Button
   </li>
   <li>
-    MicaPasswordBox
+    ComboBox
   </li>
   <li>
-    MicaProgressBar
+    Expander
   </li>
   <li>
-    MicaSymbolIcon
+    MenuListViewItem
   </li>
   <li>
-    MicaTextBox
+    PasswordBox
+  </li>
+  <li>
+    ProgressBar
+  </li>
+  <li>
+    ProgressRing
+  </li>
+  <li>
+    SymbolIcon
+  </li>
+  <li>
+    TextBox
+  </li>
+  <li>
+    RichTextBox
+  </li>
+  <li>
+    ToggleSwitch
   </li>
 </ul>
