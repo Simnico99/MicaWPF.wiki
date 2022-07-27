@@ -33,7 +33,7 @@ public partial class MainWindow : Window
 
     private void MainWindow_Loaded(object sender, RoutedEventArgs e)  //Add this entire method or add the method EnableMica to your Loaded event method.
     {
-        this.EnableMica();
+        this.EnableBackdrop();
     }
 }
 ```
