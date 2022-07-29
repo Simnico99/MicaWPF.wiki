@@ -20,7 +20,7 @@
         <li><a href="#methods-1">Methods</a></li>
         <ul>
           <li><a href="#changethemewindowstheme">ChangeTheme(WindowsTheme)</a></li>
-          <li><a href="#enablemicawindow-backdroptype-intcaptionheight">EnableMica(Window, BackdropType, int(CaptionHeight))</a></li>
+          <li><a href="#enablebackdropwindow-backdroptype-intcaptionheight">EnableBackdrop(Window, BackdropType, int(CaptionHeight))</a></li>
           <li><a href="#windowsthemetoresourcethemewindowstheme">GetWindowsTheme()</a></li>
           <li><a href="#enablemicawindow-backdroptype-intcaptionheight">WindowsThemeToResourceTheme(WindowsTheme)</a></li>
         </ul>
@@ -100,7 +100,7 @@ themeService.ChangeTheme(WindowsTheme.Light);
 ##### Results:
 ![image](https://user-images.githubusercontent.com/80013536/166700684-923c40f4-b6cd-421e-bb61-0c5e8bab98c4.png)
 
-#### EnableMica(Window, BackdropType, int(CaptionHeight))
+#### EnableBackdrop(Window, BackdropType, int(CaptionHeight))
 This method will enable Mica on the specified window it is recommended to use the extension instead.
 ##### Usage Exemple:
 ```CSharp
