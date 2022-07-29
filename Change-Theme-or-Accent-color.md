@@ -105,7 +105,7 @@ This method will enable Mica on the specified window it is recommended to use th
 ##### Usage Exemple:
 ```CSharp
 var themeService = ThemeService.GetCurrent();
-themeService.EnableMica(this, BackdropType.Mica, 20);
+themeService.EnableBackdrop(this, BackdropType.Mica, 20);
 ```
 ##### Results:
 ![image](https://user-images.githubusercontent.com/80013536/166701196-9dd48389-b1e3-4997-a991-5da63375f279.png)
