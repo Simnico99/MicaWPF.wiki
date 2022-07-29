@@ -1,7 +1,7 @@
 ## Contents
 1. [Usage](#Usage)
 2. [Result](#Result)
-## Prerequesite
+## Usage
 
 1. Add the 2 following RessourceDictionary to your App.xaml:
 ```Xaml
