@@ -43,7 +43,7 @@
 This service uses the singleton pattern so only one Class is initialized by software.
 In order to use it you have to use
 ```CSharp 
-AccentColorService.GetCurrent()
+AccentColorService.Current
 ``` 
 instead of
 ```CSharp 
@@ -56,8 +56,7 @@ new AccentColorService()
 This method will set your software to use the user current defined Windows accent color as the software default accent color. (Enabled by default)
 ##### Usage Exemple:
 ```CSharp
-var accentColorService = AccentColorService.GetCurrent();
-accentColorService.UpdateAccentsFromWindows();
+AccentColorService.Current.UpdateAccentsFromWindows();
 ```
 ##### Results:
 ![image](https://user-images.githubusercontent.com/80013536/166698178-79d0a0c1-89c1-4fcc-b09e-08d1bd1e1da8.png)
@@ -67,8 +66,7 @@ accentColorService.UpdateAccentsFromWindows();
 This method will set your software to use a custom Color as your Accent Color and will ignore the Windows Accent color.
 ##### Usage Exemple:
 ```CSharp
-var accentColorService = AccentColorService.GetCurrent();
-accentColorService.UpdateAccents(System.Windows.Media.Color.FromRgb(255, 0, 0));
+AccentColorService.Current.UpdateAccents(System.Windows.Media.Color.FromRgb(255, 0, 0));
 ```
 ##### Results:
 ![image](https://user-images.githubusercontent.com/80013536/166698957-389452fe-e77a-4c0c-bc84-cdb34b06d841.png)
@@ -81,7 +79,7 @@ accentColorService.UpdateAccents(System.Windows.Media.Color.FromRgb(255, 0, 0));
 This service uses the singleton pattern so only one Class is initialized by software.
 In order to use it you have to use
 ```CSharp 
-ThemeService.GetCurrent()
+ThemeService.Current
 ``` 
 instead of
 ```CSharp 
@@ -94,8 +92,7 @@ new ThemeService()
 This method will set your software current theme. (Light or Dark)
 ##### Usage Exemple:
 ```CSharp
-var themeService = ThemeService.GetCurrent();
-themeService.ChangeTheme(WindowsTheme.Light);
+ThemeService.Current.ChangeTheme(WindowsTheme.Light);
 ```
 ##### Results:
 ![image](https://user-images.githubusercontent.com/80013536/166700684-923c40f4-b6cd-421e-bb61-0c5e8bab98c4.png)
@@ -104,8 +101,7 @@ themeService.ChangeTheme(WindowsTheme.Light);
 This method will enable Mica on the specified window it is recommended to use the extension instead.
 ##### Usage Exemple:
 ```CSharp
-var themeService = ThemeService.GetCurrent();
-themeService.EnableBackdrop(this, BackdropType.Mica, 20);
+ThemeService.Current.EnableBackdrop(this, BackdropType.Mica, 20);
 ```
 ##### Results:
 ![image](https://user-images.githubusercontent.com/80013536/166701196-9dd48389-b1e3-4997-a991-5da63375f279.png)
@@ -136,8 +132,7 @@ Console output: pack://application:,,,/MicaWPF;component/Styles/Themes/MicaDark.
 Changing IsThemeAware will change if the Software is going to change theme if the user change it in the Windows settings (Enabled by default)
 ##### Usage Exemple:
 ```CSharp
-var themeService = ThemeService.GetCurrent();
-themeService.IsThemeAware = false;
+ThemeService.Current.IsThemeAware = false;
 ```
 
 ## Dependency Injection
