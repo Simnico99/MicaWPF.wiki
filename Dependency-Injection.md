@@ -20,8 +20,19 @@ You will need to install the MicaWPF.DependencyInjection NuGet Package.
 It is easy to implement just add ```.UseMicaWPF()``` to your ```IHostBuilder```.
 
 ```CSharp
+//Without Options
 var builder = new HostBuilder();
 builder.UseMicaWPF();
+
+//With Options
+var builder = new HostBuilder();
+builder.UseMicaWPF(options => 
+{
+    options.AccentColor = Color.FromArgb(1, 255, 100, 100);
+    options.UpdateAccentFromWindows = false;
+    options.Theme = WindowsTheme.Dark;
+    options.IsThemeAware = false;
+});
 ```
 
 It allows you to access the ```IThemeService``` and ```IAccentService``` from dependency injection.
