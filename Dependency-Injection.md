@@ -29,9 +29,7 @@ var builder = new HostBuilder();
 builder.UseMicaWPF(options => 
 {
     options.AccentColor = Color.FromArgb(1, 255, 100, 100);
-    options.UpdateAccentFromWindows = false;
     options.Theme = WindowsTheme.Dark;
-    options.IsThemeAware = false;
 });
 ```
 
