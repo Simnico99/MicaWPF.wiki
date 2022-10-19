@@ -128,11 +128,12 @@ Console output: pack://application:,,,/MicaWPF;component/Styles/Themes/MicaDark.
 
 ### Properties
 
-#### IsThemeAware { get; set; }
-Changing IsThemeAware will change if the Software is going to change theme if the user change it in the Windows settings (Enabled by default)
+#### IsThemeAware { get; }
+Will tell if the service is listening for theme change.
 ##### Usage Exemple:
 ```CSharp
-ThemeService.Current.IsThemeAware = false;
+var currentThemeAwareness = ThemeService.Current.IsThemeAware;
+Console.WriteLine(currentThemeAwareness); //True by default
 ```
 
 ## Dependency Injection
