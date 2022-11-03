@@ -28,6 +28,13 @@
         <li><a href="#results-1">Results</a></li>
       </ul>
     </li>
+    <li>
+      <a href="#titlebartype">TitleBarType</a>
+      <ul>
+        <li><a href="#usage-exemple-4">Usage Exemple</a></li>
+        <li><a href="#results-2">Results</a></li>
+      </ul>
+    </li>
   </ol>
 </details>
 
@@ -132,3 +139,37 @@ The `TitleBarContent` property let you add controls in the titlebar
 ```
 ##### Results:
 ![image](https://user-images.githubusercontent.com/80013536/168130242-5dfe6cf8-a28c-4e17-8b57-9857a7c705b3.png)
+
+
+#### TitleBarType
+The `TitleBarType` property let you switch between a Win32 (Default) or WinUI styled TitleBar.
+##### Usage Exemple:
+```Xaml
+<mica:MicaWindow  
+        x:Class="MicaWPF.DesktopApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+       xmlns:mica="clr-namespace:MicaWPF.Controls;assembly=MicaWPF" 
+        mc:Ignorable="d"
+        Title="MainWindow" 
+        Height="450" 
+        Width="800"
+        TitleBarType="WinUI">
+    <Grid>
+
+    </Grid>
+</mica:MicaWindow>
+```
+##### Results:
+```xaml
+TitleBarType="WinUI"
+```
+![image](https://user-images.githubusercontent.com/80013536/199700565-82afd2bd-12c3-45ed-8c01-e38defe688f0.png)
+
+```xaml
+TitleBarType="Win32"
+```
+![image](https://user-images.githubusercontent.com/80013536/199700712-92f7e9dc-572c-4095-8b13-037135f97755.png)
+
