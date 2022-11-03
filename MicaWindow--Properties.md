@@ -164,12 +164,12 @@ The `TitleBarType` property let you switch between a Win32 (Default) or WinUI st
 ```
 ##### Results:
 ```xaml
+TitleBarType="Win32"  <!-- This is the default one --> 
+```
+![image](https://user-images.githubusercontent.com/80013536/199700712-92f7e9dc-572c-4095-8b13-037135f97755.png)
+```xaml
 TitleBarType="WinUI"
 ```
 ![image](https://user-images.githubusercontent.com/80013536/199700565-82afd2bd-12c3-45ed-8c01-e38defe688f0.png)
 
-```xaml
-TitleBarType="Win32"
-```
-![image](https://user-images.githubusercontent.com/80013536/199700712-92f7e9dc-572c-4095-8b13-037135f97755.png)
 
