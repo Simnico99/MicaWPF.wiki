@@ -23,9 +23,11 @@ Here is an exemple:
 </mica:MicaWindow>
 ```
 
-You also need to add those 2 ressources to your App.xaml file:
-```xaml
-<Application
+<details>
+  <summary>Click me</summary>
+   You also need to add those 2 ressources to your App.xaml file:<br/>
+   ```xaml
+   <Application
     x:Class="MicaWPF.Demo"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
@@ -39,8 +41,8 @@ You also need to add those 2 ressources to your App.xaml file:
         </ResourceDictionary>
     </Application.Resources>
 </Application>
-```
-
+   ```
+</details>
 
 Now get into your Window code:
 1. Add the namespace `using MicaWPF.Controls;`.
