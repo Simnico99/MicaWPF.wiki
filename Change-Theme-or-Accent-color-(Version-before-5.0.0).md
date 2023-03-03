@@ -1,4 +1,4 @@
-[Click here for versions 5.0.0 and newer](https://github.com/Simnico99/MicaWPF/wiki/Getting-started-with-controls-(Version-before-5.0.0))
+[Click here for versions 5.0.0 and newer](https://github.com/Simnico99/MicaWPF/wiki/Change-Theme-or-Accent-color)
 ## Contents
 <details open="open">
   <summary>Table of Contents</summary>
