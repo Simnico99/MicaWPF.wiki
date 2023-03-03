@@ -26,10 +26,9 @@ Here is an exemple:
 You also need to add this ressource to your App.xaml file: ([Click here for MicaWPF version 4 and earlier](#version-4-of-micawpf-and-earlier))
 ```XAML
 <Application
-    x:Class="MicaWPF.Test.App"
+    x:Class="MicaWPF.DesktopApp.App"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-    xmlns:local="clr-namespace:MicaWPF.Test"
     xmlns:mica="clr-namespace:MicaWPF.Styles;assembly=MicaWPF" <!-- Here -->
     StartupUri="MainWindow.xaml">
     <Application.Resources>
