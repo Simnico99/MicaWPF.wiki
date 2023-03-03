@@ -1,3 +1,4 @@
+[Click here for versions before 5.0.0](https://github.com/Simnico99/MicaWPF/wiki/Change-Theme-or-Accent-color-(Version-before-5.0.0))
 ## Contents
 <details open="open">
   <summary>Table of Contents</summary>
