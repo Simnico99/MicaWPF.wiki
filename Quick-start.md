@@ -23,7 +23,7 @@ Here is an exemple:
 </mica:MicaWindow>
 ```
 
-You also need to add this ressource to your App.xaml file: ([Click here for MicaWPF version 4 and earlier](#version-4-of-micawpf-and-earlier))
+You also need to add this ressource to your App.xaml file: ([Click here for MicaWPF version 4 and earlier](https://github.com/Simnico99/MicaWPF/wiki/Quick-Start-(Versions-before-5.0.0)))
 ```XAML
 <Application
     x:Class="MicaWPF.DesktopApp.App"
@@ -75,22 +75,3 @@ The result on Windows 11:<br/>
 
 The result on Windows 10:<br/>
 ![image](https://user-images.githubusercontent.com/80013536/162547785-fadb30c1-da1c-477d-805e-78cf7a2f0129.png)
-<br/>
-<br/>
-#### Version 4 of MicaWPF and earlier:
-```xaml
-<Application
-    x:Class="MicaWPF.Demo"
-    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
-    <Application.Resources>
-        <ResourceDictionary>
-            <ResourceDictionary.MergedDictionaries>
-                  <!-- Note you can change this one to MicaLight -->
-                  <ResourceDictionary Source="pack://application:,,,/MicaWPF;component/Styles/Themes/MicaDark.xaml" /> 
-                  <ResourceDictionary Source="pack://application:,,,/MicaWPF;component/Styles/MicaWPF.xaml" />
-              </ResourceDictionary.MergedDictionaries>
-          </ResourceDictionary>
-      </Application.Resources>
-   </Application>
-```
