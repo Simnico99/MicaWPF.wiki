@@ -14,6 +14,14 @@
         <ul>
           <li><a href="#updateaccentscolor">UpdateAccents(Color)</a></li>
         </ul>
+                                                    <li><a href="#Properties">Properties</a></li>
+        <ul>
+                    <li><a href="#isthemeaware--get-set-">AccentColorChanged { get; }</a></li>
+                    <li><a href="#isthemeaware--get-set-">AccentColors { get; }</a></li>
+                    <li><a href="#isthemeaware--get-set-">AccentColorsUpdateFromWindows { get; }</a></li>
+                    <li><a href="#isthemeaware--get-set-">IsTitleBarAndWindowsBorderColored { get; }</a></li>
+                    <li><a href="#isthemeaware--get-set-">IsTitleBarAndBorderAccentAware { get; }</a></li>                    
+        </ul>
       </ul>
     </li>
     <li>
@@ -40,14 +48,6 @@
         <ul>
           <li><a href="#windowsthemetoresourcethemewindowstheme">AreTitleBarAndBordersAccented()</a></li>
           <li><a href="#enablemicawindow-backdroptype-intcaptionheight">GetAccentColor()</a></li>
-        </ul>
-                                                    <li><a href="#Properties">Properties</a></li>
-        <ul>
-                    <li><a href="#isthemeaware--get-set-">AccentColorChanged { get; }</a></li>
-                    <li><a href="#isthemeaware--get-set-">AccentColors { get; }</a></li>
-                    <li><a href="#isthemeaware--get-set-">AccentColorsUpdateFromWindows { get; }</a></li>
-                    <li><a href="#isthemeaware--get-set-">IsTitleBarAndWindowsBorderColored { get; }</a></li>
-                    <li><a href="#isthemeaware--get-set-">IsTitleBarAndBorderAccentAware { get; }</a></li>                    
         </ul>
       </ul>
 </li>
