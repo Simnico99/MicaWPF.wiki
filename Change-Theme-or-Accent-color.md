@@ -44,7 +44,7 @@
     </li>
           <li><a href="#windowsaccenthelper">WindowsAccentHelper</a>
                                     <ul>
-        <li><a href="#methods-1">Methods</a></li>
+        <li><a href="#methods-2">Methods</a></li>
         <ul>
           <li><a href="#aretitlebarandbordersaccented">AreTitleBarAndBordersAccented()</a></li>
           <li><a href="#getaccentcolor">GetAccentColor()</a></li>
@@ -53,7 +53,7 @@
 </li>
           <li><a href="#windowsthemehelper">WindowsThemeHelper</a>
                 <ul>
-        <li><a href="#methods-1">Methods</a></li>
+        <li><a href="#methods-3">Methods</a></li>
         <ul>
           <li><a href="#getcurrentwindowstheme">GetCurrentWindowsTheme()</a></li>
           <li><a href="#windowsthemetoresourcethemewindowstheme">WindowsThemeToResourceTheme(WindowsTheme)</a></li>
@@ -272,6 +272,8 @@ Console.WriteLine(currentThemeAwareness); //True by default
 
 ## WindowsAccentHelper
 
+### Methods
+
 #### AreTitleBarAndBordersAccented()
 
 Determines whether the title bar and borders are accented.
@@ -303,6 +305,8 @@ Console.WriteLine(currentAccentColors.SystemAccentColor);
 Console output: #FF0078D4 (As it is the current color I am using)
 
 ## WindowsThemeHelper
+
+### Methods
 
 #### GetCurrentWindowsTheme()
 
