@@ -23,25 +23,25 @@ Here is an exemple:
 </mica:MicaWindow>
 ```
 
-<details>
-  <summary>Click me</summary>
-   You also need to add those 2 ressources to your App.xaml file:<br/>
-   ```xaml   <Application
-    x:Class="MicaWPF.Demo"
+You also need to add this ressource to your App.xaml file: ([Click here for MicaWPF version 4 and earlier](#version-4-of-micawpf-and-earlier))
+```XAML
+<Application
+    x:Class="MicaWPF.Test.App"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="clr-namespace:MicaWPF.Test"
+    xmlns:mica="clr-namespace:MicaWPF.Styles;assembly=MicaWPF" <!-- Here -->
+    StartupUri="MainWindow.xaml">
     <Application.Resources>
         <ResourceDictionary>
             <ResourceDictionary.MergedDictionaries>
-                  <!-- Note you can change this one to MicaLight -->
-                  <ResourceDictionary Source="pack://application:,,,/MicaWPF;component/Styles/Themes/MicaDark.xaml" /> 
-                  <ResourceDictionary Source="pack://application:,,,/MicaWPF;component/Styles/MicaWPF.xaml" />
-              </ResourceDictionary.MergedDictionaries>
-          </ResourceDictionary>
-      </Application.Resources>
-   </Application>
-   ```
-</details>
+                <mica:ThemeDictionnary Theme="Auto" /> <!-- And Here (You can change to Light or Dark here) -->
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
+```
+
 
 Now get into your Window code:
 1. Add the namespace `using MicaWPF.Controls;`.
@@ -76,4 +76,22 @@ The result on Windows 11:<br/>
 
 The result on Windows 10:<br/>
 ![image](https://user-images.githubusercontent.com/80013536/162547785-fadb30c1-da1c-477d-805e-78cf7a2f0129.png)
-
+<br/>
+<br/>
+#### Version 4 of MicaWPF and earlier:
+```xaml
+<Application
+    x:Class="MicaWPF.Demo"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                  <!-- Note you can change this one to MicaLight -->
+                  <ResourceDictionary Source="pack://application:,,,/MicaWPF;component/Styles/Themes/MicaDark.xaml" /> 
+                  <ResourceDictionary Source="pack://application:,,,/MicaWPF;component/Styles/MicaWPF.xaml" />
+              </ResourceDictionary.MergedDictionaries>
+          </ResourceDictionary>
+      </Application.Resources>
+   </Application>
+```
