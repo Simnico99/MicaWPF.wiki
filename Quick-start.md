@@ -29,7 +29,7 @@ You also need to add this ressource to your App.xaml file: ([Click here for Mica
     x:Class="MicaWPF.DesktopApp.App"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-    xmlns:mica="clr-namespace:MicaWPF.Styles;assembly=MicaWPF" <!-- Here -->
+    xmlns:mica="clr-namespace:MicaWPF.Styles;assembly=MicaWPF"
     StartupUri="MainWindow.xaml">
     <Application.Resources>
         <ResourceDictionary>
