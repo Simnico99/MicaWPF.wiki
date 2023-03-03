@@ -14,13 +14,13 @@
         <ul>
           <li><a href="#updateaccentscolor">UpdateAccents(Color)</a></li>
         </ul>
-                                                    <li><a href="#Properties">Properties</a></li>
+                                                    <li><a href="#properties">Properties</a></li>
         <ul>
-                    <li><a href="#isthemeaware--get-set-">AccentColorChanged { get; }</a></li>
-                    <li><a href="#isthemeaware--get-set-">AccentColors { get; }</a></li>
-                    <li><a href="#isthemeaware--get-set-">AccentColorsUpdateFromWindows { get; }</a></li>
-                    <li><a href="#isthemeaware--get-set-">IsTitleBarAndWindowsBorderColored { get; }</a></li>
-                    <li><a href="#isthemeaware--get-set-">IsTitleBarAndBorderAccentAware { get; }</a></li>                    
+                    <li><a href="#accentcolorchanged--get-">AccentColorChanged { get; }</a></li>
+                    <li><a href="#accentcolors--get-">AccentColors { get; }</a></li>
+                    <li><a href="#accentcolorsupdatefromwindows--get-">AccentColorsUpdateFromWindows { get; }</a></li>
+                    <li><a href="#istitlebarandwindowsbordercolored--get-">IsTitleBarAndWindowsBorderColored { get; }</a></li>
+                    <li><a href="#istitlebarandborderaccentaware--get-">IsTitleBarAndBorderAccentAware { get; }</a></li>                    
         </ul>
       </ul>
     </li>
@@ -33,12 +33,12 @@
           <li><a href="#changethemewindowstheme">ChangeTheme(WindowsTheme)</a></li>
           <li><a href="#enablebackdropwindow-backdroptype-intcaptionheight">EnableBackdrop(Window, BackdropType, int(CaptionHeight))</a></li>
         </ul>
-        <li><a href="#Properties">Properties</a></li>
+        <li><a href="#properties-1">Properties</a></li>
         <ul>
-                    <li><a href="#isthemeaware--get-set-">ThemeChanged { get; }</a></li>
-                    <li><a href="#isthemeaware--get-set-">MicaEnabledWindows { get; }</a></li>
-                    <li><a href="#isthemeaware--get-set-">CurrentTheme{ get; }</a></li>
-                    <li><a href="#isthemeaware--get-set-">IsThemeAware{ get; }</a></li>
+                    <li><a href="#themechanged--get-">ThemeChanged { get; }</a></li>
+                    <li><a href="#micaenabledwindows-get-">MicaEnabledWindows { get; }</a></li>
+                    <li><a href="#currenttheme--get-">CurrentTheme{ get; }</a></li>
+                    <li><a href="#isthemeaware--get-">IsThemeAware{ get; }</a></li>
         </ul>
       </ul>
     </li>
