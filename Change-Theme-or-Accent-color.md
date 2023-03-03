@@ -1,3 +1,4 @@
+
 [Click here for versions before 5.0.0](<https://github.com/Simnico99/MicaWPF/wiki/Change-Theme-or-Accent-color-(Version-before-5.0.0)>)
 
 ## Contents
@@ -26,16 +27,27 @@
         </ul>
         <li><a href="#Properties">Properties</a></li>
         <ul>
-          <li><a href="#isthemeaware--get-set-">IsThemeAware { get; set; }</a></li>
+                    <li><a href="#isthemeaware--get-set-">ThemeChanged { get; }</a></li>
+                    <li><a href="#isthemeaware--get-set-">MicaEnabledWindows { get; }</a></li>
+                    <li><a href="#isthemeaware--get-set-">CurrentTheme{ get; }</a></li>
+                    <li><a href="#isthemeaware--get-set-">IsThemeAware{ get; }</a></li>
         </ul>
       </ul>
     </li>
           <li><a href="#WindowsAccentHelper">WindowsAccentHelper</a>
-                          <ul>
+                                    <ul>
         <li><a href="#methods-1">Methods</a></li>
         <ul>
           <li><a href="#windowsthemetoresourcethemewindowstheme">AreTitleBarAndBordersAccented()</a></li>
           <li><a href="#enablemicawindow-backdroptype-intcaptionheight">GetAccentColor()</a></li>
+        </ul>
+                                                    <li><a href="#Properties">Properties</a></li>
+        <ul>
+                    <li><a href="#isthemeaware--get-set-">AccentColorChanged { get; }</a></li>
+                    <li><a href="#isthemeaware--get-set-">AccentColors { get; }</a></li>
+                    <li><a href="#isthemeaware--get-set-">AccentColorsUpdateFromWindows { get; }</a></li>
+                    <li><a href="#isthemeaware--get-set-">IsTitleBarAndWindowsBorderColored { get; }</a></li>
+                    <li><a href="#isthemeaware--get-set-">IsTitleBarAndBorderAccentAware { get; }</a></li>                    
         </ul>
       </ul>
 </li>
@@ -103,6 +115,64 @@ AccentColorService.Current.UpdateAccents(System.Windows.Media.Color.FromRgb(255,
 ![image](https://user-images.githubusercontent.com/80013536/166698957-389452fe-e77a-4c0c-bc84-cdb34b06d841.png)
 ![image](https://user-images.githubusercontent.com/80013536/166698976-9622aab3-8315-42ef-9298-1ec08ef55efe.png)
 
+### Properties
+
+#### AccentColorChanged { get; }
+
+This is an event that will fire when the accent color get changed.
+
+```CSharp
+var currentAccentColorChanged = AccentColorService.Current.AccentColorChanged;
+currentAccentColorChanged.Subscribe((accentColors)=> 
+{
+	Console.WriteLine(accentColors.SystemAccentColor.ToString());
+});
+```
+
+#### AccentColors { get; }
+
+Will give you the current accent colors of the application.
+
+##### Usage Exemple:
+
+```CSharp
+var currentAccentColors = AccentColorService.Current.AccentColors;
+Console.WriteLine(currentAccentColors.SystemAccentColor.ToString());
+```
+
+#### AccentColorsUpdateFromWindows { get; }
+
+Will tell you if the current accent colors are updated when changed in the windows settings.
+
+##### Usage Exemple:
+
+```CSharp
+var accentColorsUpdateFromWindows = AccentColorService.Current.AccentColorsUpdateFromWindows;
+Console.WriteLine(accentColorsUpdateFromWindows.ToString());
+```
+
+#### IsTitleBarAndWindowsBorderColored { get; }
+
+Will tell you if the titlebar and borders are colored;
+
+##### Usage Exemple:
+
+```CSharp
+var isTitleBarAndWindowsBorderColored = AccentColorService.Current.IsTitleBarAndWindowsBorderColored;
+Console.WriteLine(isTitleBarAndWindowsBorderColored.ToString());
+```
+
+#### IsTitleBarAndBorderAccentAware { get; }
+
+Will tell you if it is waiting for the Windows settings to change.
+
+##### Usage Exemple:
+
+```CSharp
+var isTitleBarAndWindowsBorderColored = AccentColorService.Current.IsTitleBarAndWindowsBorderColored;
+Console.WriteLine(isTitleBarAndWindowsBorderColored.ToString());
+```
+
 ## ThemeService
 
 ### Usage
@@ -151,6 +221,43 @@ ThemeService.Current.EnableBackdrop(this, BackdropType.Mica, 20);
 ![image](https://user-images.githubusercontent.com/80013536/166701196-9dd48389-b1e3-4997-a991-5da63375f279.png)
 
 ### Properties
+
+#### ThemeChanged { get; }
+
+This is an event that will fire when the theme get changed.
+
+```CSharp
+var currentThemeChanged = ThemeService.Current.ThemeChanged;
+currentThemeChanged.Subscribe((windowsTheme)=> 
+{
+	Console.WriteLine(windowsTheme.ToString());
+});
+```
+
+#### MicaEnabledWindows{ get; }
+
+Will give you a list of all the current windows with Mica enabled.
+
+##### Usage Exemple:
+
+```CSharp
+var micaEnabledWindows = ThemeService.Current.MicaEnabledWindows;
+foreach(var window in micaEnabledWindows)
+{
+	Console.WriteLine(window.Name);
+}
+```
+
+#### CurrentTheme { get; }
+
+Will give you the current theme of the application.
+
+##### Usage Exemple:
+
+```CSharp
+var currentTheme = ThemeService.Current.CurrentTheme;
+Console.WriteLine(currentTheme.ToString());
+```
 
 #### IsThemeAware { get; }
 
