@@ -42,21 +42,21 @@
         </ul>
       </ul>
     </li>
-          <li><a href="#WindowsAccentHelper">WindowsAccentHelper</a>
+          <li><a href="#windowsaccenthelper">WindowsAccentHelper</a>
                                     <ul>
         <li><a href="#methods-1">Methods</a></li>
         <ul>
-          <li><a href="#windowsthemetoresourcethemewindowstheme">AreTitleBarAndBordersAccented()</a></li>
-          <li><a href="#enablemicawindow-backdroptype-intcaptionheight">GetAccentColor()</a></li>
+          <li><a href="#aretitlebarandbordersaccented">AreTitleBarAndBordersAccented()</a></li>
+          <li><a href="#getaccentcolor">GetAccentColor()</a></li>
         </ul>
       </ul>
 </li>
-          <li><a href="#WindowsThemeHelper">WindowsThemeHelper</a>
+          <li><a href="#windowsthemehelper">WindowsThemeHelper</a>
                 <ul>
         <li><a href="#methods-1">Methods</a></li>
         <ul>
-          <li><a href="#windowsthemetoresourcethemewindowstheme">GetCurrentWindowsTheme()</a></li>
-          <li><a href="#enablemicawindow-backdroptype-intcaptionheight">WindowsThemeToResourceTheme(WindowsTheme)</a></li>
+          <li><a href="#getcurrentwindowstheme">GetCurrentWindowsTheme()</a></li>
+          <li><a href="#windowsthemetoresourcethemewindowstheme">WindowsThemeToResourceTheme(WindowsTheme)</a></li>
         </ul>
       </ul>
 </li>
