@@ -26,21 +26,20 @@ Here is an exemple:
 <details>
   <summary>Click me</summary>
    You also need to add those 2 ressources to your App.xaml file:<br/>
-   ```xaml
-   <Application
+   ```xaml   <Application
     x:Class="MicaWPF.Demo"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
     <Application.Resources>
         <ResourceDictionary>
             <ResourceDictionary.MergedDictionaries>
-                <!-- Note you can change this one to MicaLight -->
-                <ResourceDictionary Source="pack://application:,,,/MicaWPF;component/Styles/Themes/MicaDark.xaml" /> 
-                <ResourceDictionary Source="pack://application:,,,/MicaWPF;component/Styles/MicaWPF.xaml" />
-            </ResourceDictionary.MergedDictionaries>
-        </ResourceDictionary>
-    </Application.Resources>
-</Application>
+                  <!-- Note you can change this one to MicaLight -->
+                  <ResourceDictionary Source="pack://application:,,,/MicaWPF;component/Styles/Themes/MicaDark.xaml" /> 
+                  <ResourceDictionary Source="pack://application:,,,/MicaWPF;component/Styles/MicaWPF.xaml" />
+              </ResourceDictionary.MergedDictionaries>
+          </ResourceDictionary>
+      </Application.Resources>
+   </Application>
    ```
 </details>
 
