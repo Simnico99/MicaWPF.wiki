@@ -36,7 +36,7 @@
         <li><a href="#properties-1">Properties</a></li>
         <ul>
                     <li><a href="#themechanged--get-">ThemeChanged { get; }</a></li>
-                    <li><a href="#micaenabledwindows-get-">MicaEnabledWindows { get; }</a></li>
+                    <li><a href="#backdropenabledwindows--get-">BackdropEnabledWindows { get; }</a></li>
                     <li><a href="#currenttheme--get-">CurrentTheme{ get; }</a></li>
                     <li><a href="#isthemeaware--get-">IsThemeAware{ get; }</a></li>
         </ul>
@@ -234,15 +234,15 @@ currentThemeChanged.Subscribe((windowsTheme)=>
 });
 ```
 
-#### MicaEnabledWindows{ get; }
+#### BackdropEnabledWindows { get; }
 
-Will give you a list of all the current windows with Mica enabled.
+Will give you a list of all the current windows with backdrops enabled.
 
 ##### Usage Exemple:
 
 ```CSharp
-var micaEnabledWindows = ThemeService.Current.MicaEnabledWindows;
-foreach(var window in micaEnabledWindows)
+var backdropEnabledWindows = ThemeService.Current.BackdropEnabledWindows;
+foreach(var window in backdropEnabledWindows)
 {
 	Console.WriteLine(window.Name);
 }
