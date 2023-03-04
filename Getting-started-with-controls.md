@@ -4,7 +4,25 @@
 2. [Result](#Result)
 3. [Usage (Version 4.0 and Earlier)](#usage-version-40-and-earlier)
 ## Usage
-1. Add the ResourceDictionary from the [Quick Start](https://github.com/Simnico99/MicaWPF/wiki/Quick-start)<br/>
+1. Add the ControlsDictionnary and ThemeDictionnary if it wasn't there already
+```xaml
+<Application
+    x:Class="MicaWPF.DesktopApp.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:mica="clr-namespace:MicaWPF.Styles;assembly=MicaWPF"
+    StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <mica:ThemeDictionnary Theme="Auto" />
+                <mica:ControlsDictionnary /> <!-- Here -->
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
+```
+
 2. To use the controls just add the following namespace to your Control (Window, Page, Etc)<br/>
 ```Xaml 
 xmlns:controls="clr-namespace:MicaWP.Controls;assembly=MicaWPF"
