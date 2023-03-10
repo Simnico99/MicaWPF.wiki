@@ -15,8 +15,8 @@
     <Application.Resources>
         <ResourceDictionary>
             <ResourceDictionary.MergedDictionaries>
-                <mica:ThemeDictionnary Theme="Auto" />
-                <mica:ControlsDictionnary /> <!-- Here -->
+                <mica:ThemeDictionary Theme="Auto" />
+                <mica:ControlsDictionary /> <!-- Here -->
             </ResourceDictionary.MergedDictionaries>
         </ResourceDictionary>
     </Application.Resources>
