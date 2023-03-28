@@ -6,5 +6,5 @@ A: You need to update Windows 11 to version 22H2 or higher since the other backd
 - Q: Can I change the window transparency when using mica?<br/>
 A: No windows doesn't allow to do that since the mica material has been made to be efficient and use less cpu/gpu and transparency is costly.
 
-- Q: Can I change the border radius on Winsows 11? <br/>
+- Q: Can I change the border radius on Windows 11? <br/>
 A: No the API used by Micawpf doesn't allow such a thing and there is no other API Micawpf can use.
