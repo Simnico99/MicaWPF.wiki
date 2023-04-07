@@ -34,7 +34,8 @@ You also need to add this ressource to your App.xaml file: ([Click here for Mica
     <Application.Resources>
         <ResourceDictionary>
             <ResourceDictionary.MergedDictionaries>
-                <mica:ThemeDictionnary Theme="Auto" /> <!-- And Here (You can change to Light or Dark here) -->
+                <mica:ThemeDictionary Theme="Auto" /> <!-- And Here (You can change to Light or Dark here) -->
+		<mica:ControlsDictionary /> <!-- This is mandatory -->
             </ResourceDictionary.MergedDictionaries>
         </ResourceDictionary>
     </Application.Resources>
