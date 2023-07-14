@@ -1,7 +1,4 @@
-
-[Click here for versions before 5.0.0](<https://github.com/Simnico99/MicaWPF/wiki/Change-Theme-or-Accent-color-(Version-before-5.0.0)>)
-[Click here for versions before 6.1.0 after 5.0.0](<https://github.com/Simnico99/MicaWPF/wiki/Change-Theme-or-Accent-color-(Version-before-5.0.0)>)
-
+[Click here for versions 6.1.0 and newer](https://github.com/Simnico99/MicaWPF/wiki/Change-Theme-or-Accent-color)
 ## Contents
 
 <details open="open">
