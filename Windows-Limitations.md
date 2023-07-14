@@ -1,10 +1,13 @@
-Here are the limitations imposed by windows this page is structured like a Q&A.
+Here are the limitations imposed by Windows. This page is structured in a Q&A format.
 
-- Q: Changing the backdrop type doesn't do anything what can I do?<br/>
-A: You need to update Windows 11 to version 22H2 or higher since the other backdrop types doesn't work before this version.
+- Q: Changing the backdrop type doesn't do anything. What can I do?<br/>
+A: You need to update to Windows 11 version 22H2 or higher, as the other backdrop types do not work in earlier versions.
 
-- Q: Can I change the window transparency when using mica?<br/>
-A: No windows doesn't allow to do that since the mica material has been made to be efficient and use less cpu/gpu and transparency is costly.
+- Q: Can I change the window transparency when using Mica?<br/>
+A: No, Windows does not allow that. The Mica material is designed to be efficient and use less CPU/GPU resources, and transparency is resource-intensive.
 
 - Q: Can I change the border radius on Windows 11? <br/>
-A: No the API used by Micawpf doesn't allow such a thing and there is no other API Micawpf can use.
+A: No, the API used by MicaWPF does not allow such modifications, and there is no alternative API that MicaWPF can use.
+
+- Q: I am having issues compiling the software on Windows 11. What can I do? <br/>
+A: You can either upgrade to Windows 11 version 22H2 or use MicaWPF.Lite.
