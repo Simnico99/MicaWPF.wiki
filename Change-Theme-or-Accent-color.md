@@ -1,5 +1,6 @@
 
-[Click here for versions before 5.0.0](<https://github.com/Simnico99/MicaWPF/wiki/Change-Theme-or-Accent-color-(Version-before-5.0.0)>)
+[Click here for versions before 5.0.0](<https://github.com/Simnico99/MicaWPF/wiki/Change-Theme-or-Accent-color-(Version-before-5.0.0)>)<br/>
+[Click here for versions before 6.1.0 after 5.0.0](<https://github.com/Simnico99/MicaWPF/wiki/Change-Theme-or-Accent-color-(Version-before-6.1.0-after-5.0.0)>)
 
 ## Contents
 
@@ -74,7 +75,7 @@ This service uses the singleton pattern so only one Class is initialized by soft
 In order to use it you have to use
 
 ```CSharp
-AccentColorService.Current
+MicaWPFServiceUtility.AccentColorService
 ```
 
 instead of
@@ -92,7 +93,7 @@ This method will set your software to use the user current defined Windows accen
 ##### Usage Exemple:
 
 ```CSharp
-AccentColorService.Current.UpdateAccentsFromWindows();
+MicaWPFServiceUtility.AccentColorService.UpdateAccentsFromWindows();
 ```
 
 ##### Results:
@@ -107,7 +108,7 @@ This method will set your software to use a custom Color as your Accent Color an
 ##### Usage Exemple:
 
 ```CSharp
-AccentColorService.Current.UpdateAccents(System.Windows.Media.Color.FromRgb(255, 0, 0));
+MicaWPFServiceUtility.AccentColorService.UpdateAccents(System.Windows.Media.Color.FromRgb(255, 0, 0));
 ```
 
 ##### Results:
@@ -122,7 +123,7 @@ AccentColorService.Current.UpdateAccents(System.Windows.Media.Color.FromRgb(255,
 This is an event that will fire when the accent color get changed.
 
 ```CSharp
-var currentAccentColorChanged = AccentColorService.Current.AccentColorChanged;
+var currentAccentColorChanged = MicaWPFServiceUtility.AccentColorService.AccentColorChanged;
 currentAccentColorChanged.Subscribe((accentColors)=> 
 {
 	Console.WriteLine(accentColors.SystemAccentColor.ToString());
@@ -136,7 +137,7 @@ Will give you the current accent colors of the application.
 ##### Usage Exemple:
 
 ```CSharp
-var currentAccentColors = AccentColorService.Current.AccentColors;
+var currentAccentColors = MicaWPFServiceUtility.AccentColorService.AccentColors;
 Console.WriteLine(currentAccentColors.SystemAccentColor.ToString());
 ```
 
@@ -147,7 +148,7 @@ Will tell you if the current accent colors are updated when changed in the windo
 ##### Usage Exemple:
 
 ```CSharp
-var accentColorsUpdateFromWindows = AccentColorService.Current.AccentColorsUpdateFromWindows;
+var accentColorsUpdateFromWindows = MicaWPFServiceUtility.AccentColorService.AccentColorsUpdateFromWindows;
 Console.WriteLine(accentColorsUpdateFromWindows.ToString());
 ```
 
@@ -158,7 +159,7 @@ Will tell you if the titlebar and borders are colored;
 ##### Usage Exemple:
 
 ```CSharp
-var isTitleBarAndWindowsBorderColored = AccentColorService.Current.IsTitleBarAndWindowsBorderColored;
+var isTitleBarAndWindowsBorderColored = MicaWPFServiceUtility.AccentColorService.IsTitleBarAndWindowsBorderColored;
 Console.WriteLine(isTitleBarAndWindowsBorderColored.ToString());
 ```
 
@@ -169,7 +170,7 @@ Will tell you if it is waiting for the Windows settings to change.
 ##### Usage Exemple:
 
 ```CSharp
-var isTitleBarAndWindowsBorderColored = AccentColorService.Current.IsTitleBarAndWindowsBorderColored;
+var isTitleBarAndWindowsBorderColored = MicaWPFServiceUtility.AccentColorService.IsTitleBarAndWindowsBorderColored;
 Console.WriteLine(isTitleBarAndWindowsBorderColored.ToString());
 ```
 
@@ -181,7 +182,7 @@ This service uses the singleton pattern so only one Class is initialized by soft
 In order to use it you have to use
 
 ```CSharp
-ThemeService.Current
+MicaWPFServiceUtility.ThemeService
 ```
 
 instead of
@@ -199,7 +200,7 @@ This method will set your software current theme. (Light or Dark)
 ##### Usage Exemple:
 
 ```CSharp
-ThemeService.Current.ChangeTheme(WindowsTheme.Light);
+MicaWPFServiceUtility.ThemeService.ChangeTheme(WindowsTheme.Light);
 ```
 
 ##### Results:
@@ -213,7 +214,7 @@ This method will enable Mica on the specified window it is recommended to use th
 ##### Usage Exemple:
 
 ```CSharp
-ThemeService.Current.EnableBackdrop(this, BackdropType.Mica, 20);
+MicaWPFServiceUtility.ThemeService.EnableBackdrop(this, BackdropType.Mica, 20);
 ```
 
 ##### Results:
@@ -227,7 +228,7 @@ ThemeService.Current.EnableBackdrop(this, BackdropType.Mica, 20);
 This is an event that will fire when the theme get changed.
 
 ```CSharp
-var currentThemeChanged = ThemeService.Current.ThemeChanged;
+var currentThemeChanged = MicaWPFServiceUtility.ThemeService.ThemeChanged;
 currentThemeChanged.Subscribe((windowsTheme)=> 
 {
 	Console.WriteLine(windowsTheme.ToString());
@@ -241,7 +242,7 @@ Will give you a list of all the current windows with backdrops enabled.
 ##### Usage Exemple:
 
 ```CSharp
-var backdropEnabledWindows = ThemeService.Current.BackdropEnabledWindows;
+var backdropEnabledWindows = MicaWPFServiceUtility.ThemeService.BackdropEnabledWindows;
 foreach(var window in backdropEnabledWindows)
 {
 	Console.WriteLine(window.Name);
@@ -255,7 +256,7 @@ Will give you the current theme of the application.
 ##### Usage Exemple:
 
 ```CSharp
-var currentTheme = ThemeService.Current.CurrentTheme;
+var currentTheme = MicaWPFServiceUtility.ThemeService.CurrentTheme;
 Console.WriteLine(currentTheme.ToString());
 ```
 
@@ -266,7 +267,7 @@ Will tell if the service is listening for theme change.
 ##### Usage Exemple:
 
 ```CSharp
-var currentThemeAwareness = ThemeService.Current.IsThemeAware;
+var currentThemeAwareness = MicaWPFServiceUtility.ThemeService.IsThemeAware;
 Console.WriteLine(currentThemeAwareness); //True by default
 ```
 
