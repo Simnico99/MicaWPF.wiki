@@ -11,7 +11,7 @@ You will need to install the MicaWPF.DependencyInjection NuGet Package.
    ```sh
    Install-Package MicaWPF.DependencyInjection 
    ```
-2. If you have used the NuGet Command line restore de packages.
+2. If you have used the NuGet Command line restore the packages.
    ```sh
    nuget restore ProjectName.sln
    ```
